@@ -1,0 +1,219 @@
+{
+  "generator_version": "1.0.0",
+  "repo_name": "100-Days-Of-ML-Code",
+  "repo_source": "/home/user/100-Days-Of-ML-Code/",
+  "repo_fingerprint": "5d67810c1498082e7bb262cf6397d7861dfd9891",
+  "commit_sha": "5d67810c1498082e7bb262cf6397d7861dfd9891",
+  "commit_date": "2020-07-15 10:54:59 +0530",
+  "commit_message": "Delete index.py",
+  "scan_timestamp": "2025-11-15T13:09:33.997644",
+  "file_count": 39,
+  "text_files": 24,
+  "binary_files": 15,
+  "docs_created": 86,
+  "bytes_written": 134650,
+  "words_estimated": 25000,
+  "status": "completed",
+  "documentation_files": [
+    {
+      "path": "docs/CODE_OF_CONDUCT_docs.md",
+      "size": 9649
+    },
+    {
+      "path": "docs/.gitignore_kw.md",
+      "size": 1091
+    },
+    {
+      "path": "docs/.gitattributes_kw.md",
+      "size": 664
+    },
+    {
+      "path": "docs/doc.md",
+      "size": 760
+    },
+    {
+      "path": "docs/.gitignore_docs.md",
+      "size": 1496
+    },
+    {
+      "path": "docs/Info-graphs_readme_docs.md",
+      "size": 268
+    },
+    {
+      "path": "docs/index.md",
+      "size": 944
+    },
+    {
+      "path": "docs/Other_Docs_readme_kw.md",
+      "size": 164
+    },
+    {
+      "path": "docs/verification_report.md",
+      "size": 7732
+    },
+    {
+      "path": "docs/_config.yml_docs.md",
+      "size": 1365
+    },
+    {
+      "path": "docs/Other_Docs_readme_docs.md",
+      "size": 267
+    },
+    {
+      "path": "docs/manifest.json",
+      "size": 588
+    },
+    {
+      "path": "docs/CONTRIBUTING_docs.md",
+      "size": 1947
+    },
+    {
+      "path": "docs/.progress.log",
+      "size": 218
+    },
+    {
+      "path": "docs/LICENSE_kw.md",
+      "size": 3373
+    },
+    {
+      "path": "docs/README_kw.md",
+      "size": 15720
+    },
+    {
+      "path": "docs/README_docs.md",
+      "size": 11048
+    },
+    {
+      "path": "docs/_config.yml_kw.md",
+      "size": 855
+    },
+    {
+      "path": "docs/.file_progress.json",
+      "size": 1926
+    },
+    {
+      "path": "docs/datasets_readme_docs.md",
+      "size": 265
+    },
+    {
+      "path": "docs/datasets_readme_kw.md",
+      "size": 158
+    },
+    {
+      "path": "docs/sub.md",
+      "size": 325
+    },
+    {
+      "path": "docs/.gitattributes_docs.md",
+      "size": 1320
+    },
+    {
+      "path": "docs/comprehensive_book.md",
+      "size": 15073
+    },
+    {
+      "path": "docs/Info-graphs_readme_kw.md",
+      "size": 167
+    },
+    {
+      "path": "docs/CODE_OF_CONDUCT_kw.md",
+      "size": 10130
+    },
+    {
+      "path": "docs/LICENSE_docs.md",
+      "size": 4257
+    },
+    {
+      "path": "docs/CONTRIBUTING_kw.md",
+      "size": 1806
+    },
+    {
+      "path": "docs/keywords.md",
+      "size": 6639
+    },
+    {
+      "path": "docs/.github/ISSUE_TEMPLATE/bug_report_kw.md",
+      "size": 317
+    },
+    {
+      "path": "docs/.github/ISSUE_TEMPLATE/bug_report_docs.md",
+      "size": 529
+    },
+    {
+      "path": "docs/.github/ISSUE_TEMPLATE/doc.md",
+      "size": 455
+    },
+    {
+      "path": "docs/.github/ISSUE_TEMPLATE/index.md",
+      "size": 297
+    },
+    {
+      "path": "docs/.github/ISSUE_TEMPLATE/feature_request_kw.md",
+      "size": 323
+    },
+    {
+      "path": "docs/.github/ISSUE_TEMPLATE/sub.md",
+      "size": 402
+    },
+    {
+      "path": "docs/.github/ISSUE_TEMPLATE/feature_request_docs.md",
+      "size": 530
+    },
+    {
+      "path": "docs/Info-graphs/Day_12_docs.md",
+      "size": 540
+    },
+    {
+      "path": "docs/Info-graphs/Day_43_docs.md",
+      "size": 540
+    },
+    {
+      "path": "docs/Info-graphs/doc.md",
+      "size": 452
+    },
+    {
+      "path": "docs/Info-graphs/Day_33_docs.md",
+      "size": 540
+    },
+    {
+      "path": "docs/Info-graphs/Day_54_docs.md",
+      "size": 540
+    },
+    {
+      "path": "docs/Info-graphs/index.md",
+      "size": 538
+    },
+    {
+      "path": "docs/Info-graphs/Day_7_docs.md",
+      "size": 533
+    },
+    {
+      "path": "docs/Info-graphs/Day_4_docs.md",
+      "size": 533
+    },
+    {
+      "path": "docs/Info-graphs/Day_23_docs.md",
+      "size": 540
+    },
+    {
+      "path": "docs/Info-graphs/Day_2_docs.md",
+      "size": 533
+    },
+    {
+      "path": "docs/Info-graphs/sub.md",
+      "size": 391
+    },
+    {
+      "path": "docs/Info-graphs/Day_1_docs.md",
+      "size": 533
+    },
+    {
+      "path": "docs/Info-graphs/Day_3_docs.md",
+      "size": 533
+    },
+    {
+      "path": "docs/Other Docs/doc.md",
+      "size": 447
+    }
+  ]
+}
